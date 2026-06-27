@@ -1,0 +1,61 @@
+body { font-family:"Roboto", sans-serif;}
+
+body {margin: 0;
+font-family: "roboto", sans-serif;
+background-color: #ffff;
+color: #434455;}
+
+ul,ol{margin: 0;
+padding: 0;
+list-style: none;}
+
+h1,h2,h3,h4,h5,h6,p {margin: 0;}
+
+a {text-decoration: none;
+color: inherit;}
+
+button {cursor: pointer;
+border: none;}
+
+header {display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 24xp 0;}
+
+nav ul{display: flex;
+gap: 40px;}
+
+.logo {font-family: "Raleway", sans-serif;
+font-weight: 700;
+font-size: 18px;}
+
+.hero { text-align: center;
+padding: 120px0;
+background-color: #2e2f42;}
+
+.hero h1 { font-size: 56PX;
+color: white;
+margin-bottom: 48px;}
+
+.hero button { background-color: #4d5ea5;
+color: white;
+padding: 16px 32px;}
+
+section ul {display: flex;
+gap: 24px;}
+
+h3 {font-size: 20px;}
+
+.team {background-color: #f4f4fd;
+padding: 120px 0;}
+
+.team ul {display: flex;
+gap: 24px;}
+
+.team li {background-color: white;
+padding: 32px;}
+
+footer {background: #2e2f42;
+color: white;
+padding: 100px0;}
+
