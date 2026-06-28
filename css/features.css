@@ -3,7 +3,6 @@
 }
 
 .futures-title {
-  font-size:;
 }
 .futures-list {
   font-weight: 500;
@@ -13,4 +12,14 @@
 }
 .futures-point {
   color: #434455;
+}
+
+.futures-point-title {
+  color: #2e2f42;
+}
+
+.futures-point-text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
 }
