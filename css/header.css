@@ -22,8 +22,10 @@
   color: #2e2f42;
 }
 
-.nav-link:hover .nav-link:focus .contact-link:hover .contact-link:focus {
-  color: #404ddf;
+.nav-link:hover,
+:focus .contact-link:hover,
+:focus {
+  color: #404bbf;
 }
 .header-adress {
   font-weight: 400;
