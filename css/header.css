@@ -23,8 +23,9 @@
 }
 
 .nav-link:hover,
-:focus .contact-link:hover,
-:focus {
+.nav-link:focus,
+.contact-link:hover,
+.contact-link:focus {
   color: #404bbf;
 }
 .header-adress {
